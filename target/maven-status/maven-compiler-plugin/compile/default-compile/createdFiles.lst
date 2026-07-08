@@ -1,0 +1,6 @@
+com\example\productCrud\dto\ProductDto.class
+com\example\productCrud\entity\Product.class
+com\example\productCrud\ProductCrudApplication.class
+com\example\productCrud\repository\ProductRepository.class
+com\example\productCrud\service\ProductService.class
+com\example\productCrud\controller\ProductController.class
