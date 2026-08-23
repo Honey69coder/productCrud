@@ -18,19 +18,30 @@ import com.example.productCrud.dto.ProductDto;
 import com.example.productCrud.entity.Product;
 import com.example.productCrud.service.ProductService;
 
+import lombok.extern.slf4j.Slf4j;
+
+
 @RestController
 @RequestMapping("/products")
+@Slf4j
 public class ProductController {
 	
 	@Autowired
 	private ProductService service;
 	@PostMapping
     public ResponseEntity<Product> insert(@RequestBody ProductDto dto) {
+		
         return new ResponseEntity<>(service.insert(dto), HttpStatus.CREATED);
+        
     }
 
     @GetMapping
     public ResponseEntity<List<Product>> getAll() {
+    	log.info("this is a info..");
+    	log.trace("Tracing the data..");
+    	log.error("There was an error in your project..");
+    	log.warn("Warning...");
+    	log.debug("debugging..");
         return ResponseEntity.ok(service.getAll());
     }
 
